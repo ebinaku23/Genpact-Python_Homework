@@ -5,3 +5,12 @@
 2026-04-01 15:59:07,884 [ERROR] Unexpected error loading data: 'module' object is not callable
 2026-04-01 15:59:15,057 [ERROR] Unexpected error loading data: 'module' object is not callable
 2026-04-01 15:59:19,725 [ERROR] Unexpected error loading data: 'module' object is not callable
+2026-04-01 16:02:00,047 [INFO] Data loaded successfully from data\gradebook.json
+2026-04-01 16:02:00,048 [INFO] Data saved successfully to data\gradebook.json
+2026-04-01 16:02:00,080 [INFO] Data loaded successfully from data\gradebook.json
+2026-04-01 16:02:00,081 [INFO] Data saved successfully to data\gradebook.json
+2026-04-01 16:02:00,103 [INFO] Data loaded successfully from data\gradebook.json
+2026-04-01 16:02:00,104 [INFO] Data saved successfully to data\gradebook.json
+2026-04-01 16:02:00,126 [INFO] Data loaded successfully from data\gradebook.json
+2026-04-01 16:02:00,127 [INFO] Data saved successfully to data\gradebook.json
+2026-04-01 16:02:02,991 [INFO] Data loaded successfully from data\gradebook.json
