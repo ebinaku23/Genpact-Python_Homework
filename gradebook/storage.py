@@ -14,7 +14,7 @@ logging.basicConfig(
 DATA_FILE = os.path.join("data", "gradebook.json")
 
 def load_data():
-    """We will load data from the JSONfile, and if the file is not found we return empty"""
+    #We will load data from the JSONfile, and if the file is not found we return empty
     if not os.path.exists(DATA_FILE):
         logging.info(f"{DATA_FILE} not found. Beginning with empty data.")
         return {"students": [], "courses": [], "enrollments": []}
