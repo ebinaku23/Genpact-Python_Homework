@@ -19,7 +19,13 @@ def add_student(name:str):
 def add_course(code, title):
     data = load_data()
 
-    course = {"code": code.upper(), 'title': title}
+    code = code.upper()
+
+    #Prevent duplicates
+    if any(course["code"] == code for course in data["courses"]):
+        raise ValueError("Course already exists")
+
+    course = {"code": code, "title": title}
     data["courses"].append(course)
 
     save_data(data)

@@ -9,19 +9,13 @@
         {
             "code": "CS101",
             "title": "Intro"
-        },
-        {
-            "code": "CS101",
-            "title": "Intro"
         }
     ],
     "enrollments": [
         {
             "student_id": 1,
             "course_code": "CS101",
-            "grades": [
-                95
-            ]
+            "grades": []
         }
     ]
 }
