@@ -39,7 +39,7 @@ git clone <repo-url>
 cd gradebook_project
 
 3.2 Seed sample data
-# option to remove old data
+-option to remove old data
 rm data/gradebook.json        
 python -m scripts.seed 
 Output: 
